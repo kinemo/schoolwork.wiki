@@ -1,0 +1,1 @@
+Det har gått nästan 3 minuter sen Elvars wiki blev ändrad. Än så länge ser vi inga förändringar i hans beteende. Vi fortsätter vår spaning.
